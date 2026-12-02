@@ -1,0 +1,12 @@
+{
+  "chunks": [
+    {
+      "id": "hours",
+      "text": "The library is closed on Sundays."
+    }
+  ],
+  "answer": {
+    "text": "Parking costs five dollars.",
+    "citations": []
+  }
+}

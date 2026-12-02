@@ -1,0 +1,22 @@
+{
+  "name": "grounded-or-not",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test checker.test.ts",
+    "check": "node cli.ts",
+    "typecheck": "tsc"
+  },
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^5.8.3"
+  },
+  "exports": "./checker.ts",
+  "engines": {
+    "node": ">=24"
+  }
+}
